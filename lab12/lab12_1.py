@@ -6,7 +6,7 @@ def show_msg():
     label.config(text=ch)
 
 root = tk.Tk()
-root.title("Информационная панель")
+root.title("Предсказание")
 root.geometry("460x300")
 root.configure(bg="#ffffff")
 
