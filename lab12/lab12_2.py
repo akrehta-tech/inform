@@ -1,5 +1,4 @@
 import tkinter as tk
-import random
 
 def set_color(color):
     root.configure(bg=color)
